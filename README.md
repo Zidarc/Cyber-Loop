@@ -104,7 +104,7 @@ Common scripts:
 ## 👥 Team
 
 - Hunza Shahzadi — Frontend Developer — https://github.com/hunzashahzadi23
-- Abdul Rahman — Frontend Developer — https://github.com/AbdulRahman10725
+- Abdul Rahman — Frontend Developer — https://github.com/AbdulRahman10724
 
 
 
