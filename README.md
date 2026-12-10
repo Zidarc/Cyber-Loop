@@ -106,5 +106,5 @@ Common scripts:
 - Hunza Shahzadi — Frontend Developer — https://github.com/hunzashahzadi23
 - Abdul Rahman — Frontend Developer — https://github.com/AbdulRahman10724
 
-
-
+## License
+MIT, see [LICENSE](LICENSE).
